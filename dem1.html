@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        #card{
+            width:50vw ;
+            padding: 20px;
+            border: 1px solid black;
+            border-radius: 15px;
+            margin: 20px auto;
+        }
+        legend{
+            background-color: yellow;
+        }
+        #but{
+            justify-content: center;
+        }
+
+    </style>
+</head>
+<body>
+    <form id="card" action="dem2.html">
+        <fieldset>
+            <legend>Client</legend>
+            <table cellspacing="8">
+                <tr>
+  <td>Civilité</td>
+  <td>
+    <input type="radio" id="mlle" name="civilite" value="Mademoiselle">
+    <label for="mlle">Mademoiselle</label>
+    <input type="radio" id="mme" name="civilite" value="Madame">
+    <label for="mme">Madame</label>
+    <input type="radio" id="m" name="civilite" value="Monsieur" checked>
+    <label for="m">Monsieur</label>
+  </td>
+</tr>
+<tr>
+        <td> <label for="nom">Nom/Prenom : </label></td>
+        <td>
+            <input type="text" id="nom" name="nom"  minlength="5" maxlength="20" required>
+        </td>
+<tr>
+  <td><label for="adresse">Adress :</label></td>
+  <td>
+    <textarea id="adresse" name="adresse" rows="4" cols="30" placeholder="Rue No;Boite postale"></textarea>
+  </td>
+</tr>
+<tr>
+<td>
+<label for="cp">No postal /</label>
+    <label for="loc">Localite</label>
+  </td>
+<td>
+    <input type="text" id="cp" name="cp" maxlength="10">
+    <input type="text" id="loc" name="localite" value="Laussanne">
+  </td>
+</tr>
+<tr>
+  <td><label for="pays">Pays</label></td>
+  <td>
+    <select id="pays" name="pays">
+      <option value="Maroc" selected>Maroc</option>
+      <option value="algerienne">algerienne</option>
+      <option value="france">france</option>
+      <option value="espagne">espagne</option>
+    </select>
+  </td>
+</tr>
+ <tr>
+    <td>Plateforme(s)</td>
+    <td>
+    <input type="checkbox" checked id="WINDOWS" name="WINDOWS" value="WINDOWS">
+    <label for="WINDOWS">WINDOWS</label>
+    <input type="checkbox" id="Macintoch" name="Macintoch" value="Macintoch">
+    <label for="Macintoch">Macintoch</label>
+    <input type="checkbox" checked id="Unix" name="Unix" value="Unix">
+    <label for="Unix">Unix</label>
+
+        </td>
+      </tr>
+      <tr>
+  <td><label for="app">Application</label></td>
+  <td>
+    <select id="app" name="application" multiple size="5">
+      <option value="bureautique" selected>bureautique</option>
+      <option value="SGBD">SGBD</option>
+      <option value="DAO">DAO</option>
+      <option value="internet" selected>internet</option>
+      <option value="Statistiques">Statistiques</option>
+    </select>
+  </td>
+</tr>
+
+            </table>
+            <tr>
+
+        </fieldset>
+<tr>
+  <td>
+    <button type="submit">Soumettre formulaire</button>
+    <button type="reset">Effacer</button>
+  </td>
+</tr>
+    </form>
+
+</body>
+</html>
